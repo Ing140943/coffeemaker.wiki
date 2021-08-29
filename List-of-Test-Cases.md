@@ -17,5 +17,5 @@
 |15| testAddNonNumMilk()| E| Try to add non-number input to the amount of milk.| It should throw an exception.|
 |16| testAddNonNumSugar()| E| Try to add non-number input to the amount of sugar.| It should throw an exception.|
 |17| testAddNonNumChocolate()| E| Try to add non-number input to the amount of chocolate.| It should throw an exception.|
-|11| testAddNonNumCoffee()| E| Try to add non-number input to the amount of coffee.| It should throw an exception.|
+
 
