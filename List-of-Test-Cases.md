@@ -17,5 +17,9 @@
 |15| testAddNonNumMilk()| E| Try to add non-number input to the amount of milk.| It should throw an exception.|
 |16| testAddNonNumSugar()| E| Try to add non-number input to the amount of sugar.| It should throw an exception.|
 |17| testAddNonNumChocolate()| E| Try to add non-number input to the amount of chocolate.| It should throw an exception.|
+|18| testCheckInventory()| F| Checking the amount of each type in inventory.| The number of each type in inventory.|
+|19| testMakeCoffeeWithSufficientResource()| E, F| Can make coffee if we have enough ingredients.| The beverage from order.|
+
+ 
 
 
