@@ -1,4 +1,4 @@
-|ID| Use Case| Description | Tested Case ID| Result|
+|ID| Use Case| Briefly Description | Tested Case ID| Result|
 |:-|:---------------|:------------|:-----------|:------|
 |A| Waiting Stage|It should have only 6 different options.|-|-|
 |B| Add a Recipe| It should contain only 3 recipes.|-|-|
