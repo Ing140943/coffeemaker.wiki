@@ -9,7 +9,7 @@
 |7| testDeleteNonExistRecipe()| C| Delete the recipe from the user input.| The recipe book should not remove the non-existing recipe.|
 |8| testEditExistRecipe| D| Edit the existing recipe in the recipe book.| The recipe that was edited should change.|
 |9| testEditNonExistRecipe()| D| Edit the non-exist recipe in the recipe book.| The recipe book should not allow editing the non-exist book.|
-|10| testCanNotChangeName()|D| The name of menu may not changed.| The name should not be changed.|
+|10| testEditMayNotChangeName()|D| The name of menu may not changed.| The name should not be changed.|
 |11| testAddInventoryWithPositiveInteger| E| Test add CoffeeMaker ingredients to inventory| The number of kinds of stuff in inventory should increase as the user input.|
 |12| testAddNegativeIntegerCoffee()| E| Try to add negative number input to the amount of coffee.| It should throw an exception.|
 |13| testAddNegativeIntegerMilk()| E| Try to add negative number input to the amount of milk.| It should throw an exception.|
