@@ -1,7 +1,7 @@
 |ID| Use Case| Briefly Description | Tested Case ID| Result|
 |-|---------------|------------|-----------|------|
-|A| Waiting Stage|It should have only 6 different options.|1|-|
-|B| Add a Recipe| It should contain only 3 recipes.|2,3,4|2: pass, 3: fail, 4: pass|
+|A| Waiting Stage|It should have only 6 different options.|-|-|
+|B| Add a Recipe| It should contain only 3 recipes.|1,2,3,4|1: pass, 2: pass, 3: fail, 4: pass|
 |C| Delete a Recipe| Delete the existing recipe in the list of CoffeeMaker.|5,6,7|5: fail, 6: fail, 7: pass|
 |D| Edit a Recipe| Edit the existing recipe in the list of CoffeeMaker.|8,9,10|8: pass, 9: fail, 10: fail |
 |E| Add Inventory| Add the amount of coffee, milk, sugar, and chocolate to inventory in CoffeeMaker.|11-19,21|11-12: pass, 13: fail, 14-19: pass|
