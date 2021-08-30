@@ -1,5 +1,5 @@
 |ID|Test Cases          | Requirement ID          | Description    | Expected Result  |
-|:-|:-------------------|:------------------------|:---------------|:-----------------|
+|-|-------------------|------------------------|---------------|-----------------|
 |1| testActiveSixOptionsInConsole()|A| There are 6 exist options in console.||
 |2| testAddValidRecipe()|B| Test create valid recipe.| Can add valid recipe to the recipe book correctly.|
 |3| testAddInvalidRecipe()|B| Test create invalid recipe.| Can not add invalid recipe to the recipe book correctly.|
