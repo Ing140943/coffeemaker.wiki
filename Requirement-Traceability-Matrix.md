@@ -1,5 +1,5 @@
 |ID| Use Case| Briefly Description | Tested Case ID| Test Result |
-|-|---------------|------------|-----------|-------|
+|-|---------------|------------|-----------|---------|
 |A| Waiting Stage|It should have only 6 different options.|-|-|
 |B| Add a Recipe| It should contain only 3 recipes.|1,2,3,4|1: ✅<br /> 2: ✅ <br /> 3: ❌ <br /> 4: ✅|
 |C| Delete a Recipe| Delete the existing recipe in the list of CoffeeMaker.|5,6,7|5: ❌ <br />6: ❌<br /> 7: ✅|
