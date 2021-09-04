@@ -6,4 +6,4 @@
 |D| Edit a Recipe| Edit the existing recipe in the list of CoffeeMaker.|8,9,10|8: ✅ <br />9: ✅ <br />10: ❌ |
 |E| Add Inventory| Add the amount of coffee, milk, sugar, and chocolate to inventory in CoffeeMaker.|11-19,21|11: ❌<br />12: ✅<br /> 13: ❌<br />14: ✅<br />15: ✅<br />16: ✅<br />17: ✅<br />18: ✅<br />19: ✅  |
 |F| Check Inventory| Check the amount of 4 ingredients in inventory.|20,21,22|20: ✅<br /> 21: ❌<br /> 22: ✅|
-|G| Purchase Beverage| Pay for the selected recipe from the user.|23,24|23: ✅<br /> 24: ✅|
+|G| Purchase Beverage| Pay for the selected recipe from the user.|23,24,25,26|23: ✅<br /> 24: ✅<br />25: ✅<br /> 26: ✅|
