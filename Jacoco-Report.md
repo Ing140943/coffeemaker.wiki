@@ -5,3 +5,7 @@ In the CoffeemakerTest, I can get 100% of the Inventory class and Coffeemaker cl
 
 ## edu.ncsu.csc326.coffeemaker
 
+
+## Coffeemaker Class
+
+## Inventory Class
