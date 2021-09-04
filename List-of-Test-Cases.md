@@ -24,6 +24,8 @@
 |22| testMakeCoffeeWithInsufficientResource()| F| We can't make coffee if we don't have enough ingredients.| No beverage out from coffeeMaker.|
 |23| testMakeCoffeeWithSufficientPay()|G| We can pay for the beverage if we have enough money.| The user gets the beverage.|
 |24| testMakeCoffeeWithInsufficientPay()|G| We can not get the beverage if we don't pay.| The user can not obtain a beverage.|
+|25| testMakeCoffeeWithNoneRecipe()|G| We can not get the beverage if it not exist.| The user can not obtain a beverage.|
+|26| testMakeCoffeeWithNotEnoughIngredients()|G| We can not serve the coffee if we don't have ingredients even the user can pay| The user can not obtain a beverage.|
 
  
 
