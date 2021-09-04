@@ -26,7 +26,13 @@
 |24| testMakeCoffeeWithInsufficientPay()|G| We can not get the beverage if we don't pay.| The user can not obtain a beverage.|
 |25| testMakeCoffeeWithNoneRecipe()|G| We can not get the beverage if it not exist.| The user can not obtain a beverage.|
 |26| testMakeCoffeeWithNotEnoughIngredients()|G| We can not serve the coffee if we don't have ingredients even the user can pay| The user can not obtain a beverage.|
-
- 
+|27| testNotEnoughCoffee()| We can not make coffee if we don't have enough coffee.| It should throw a Recipe exception.|
+|28| testNotEnoughMilk()| We can not make coffee if we don't have enough milk.| It should throw a Recipe exception.|
+|29| testNotEnoughSugar()| We can not make coffee if we don't have enough sugar.| It should throw a Recipe exception.|
+|30| testNotEnoughCoffee()| We can not make coffee if we don't have enough chocolate.| It should throw a Recipe exception.|
+|31| testSetAmountCoffeeOfInventory()| We can not set the amount of coffee to negative value.| The inventory should not set the invalid value of coffee.|
+|32| testSetAmountMilkOfInventory()| We can not set the amount of milk to a negative value.| The inventory should not set the invalid value of milk.|
+|33| testSetAmountSugarOfInventory()| We can not set the amount of sugar to a negative value.| The inventory should not set the invalid value of sugar.|
+|33| testSetAmountChocolateOfInventory()| We can not set the amount of chocolate to a negative value.| The inventory should not set the invalid value of chocolate.|
 
 
