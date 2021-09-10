@@ -35,4 +35,6 @@
 |33| testSetAmountSugarOfInventory()|E|We can not set the amount of sugar to a negative value.| The inventory should not set the invalid value of sugar.|
 |34| testSetAmountChocolateOfInventory()|E|We can not set the amount of chocolate to a negative value.| The inventory should not set the invalid value of chocolate.|
 
+!note test case 35 - 46 are in mock test
+
 
